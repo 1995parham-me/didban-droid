@@ -1,0 +1,29 @@
+# Android / Gradle
+*.iml
+.gradle/
+build/
+local.properties
+.cxx/
+release/
+
+# Signing material never belongs in this repository.
+*.jks
+*.keystore
+keystore.properties
+
+# Nor does the node's token. The app keeps it encrypted on the phone only.
+*.token
+.env
+
+# A bare `Icon` in the common global gitignore excludes any `icon` directory
+# on a case-insensitive filesystem.
+!icon/
+
+# IDE
+.idea/
+.kotlin/
+captures/
+*.hprof
+
+# macOS
+.DS_Store
