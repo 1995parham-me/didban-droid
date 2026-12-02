@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-02T18:52:05.102938475+01:00",
+  "ok": true,
+  "selector": "proxy",
+  "now": "auto",
+  "exit": "hy2-home",
+  "exits": [
+    {"name": "hy2-home", "type": "Hysteria2", "delay_ms": 265, "at": "2026-12-02T18:51:30+01:00", "active": true},
+    {"name": "trojan-home", "type": "Trojan", "delay_ms": 0, "at": "2026-12-02T18:51:30+01:00", "active": false},
+    {"name": "vless-home", "type": "VLESS", "active": false}
+  ],
+  "download_total": 734003200,
+  "upload_total": 52428800,
+  "down_bps": 120345.5,
+  "up_bps": 8123.25,
+  "flows": [
+    {"id": "f1", "network": "tcp", "host": "github.com", "dest": "140.82.121.4:443", "source": "10.81.0.12:51234", "exit": "hy2-home", "start": "2026-12-02T18:50:00+01:00", "download": 1024, "upload": 512, "down_bps": 10.5, "up_bps": 2.0}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "at": "0001-01-01T00:00:00Z",
+  "mode": "searching",
+  "signal": 0,
+  "weak": false,
+  "clients": null,
+  "uplink": {"name": "wlan0", "state": "30 (disconnected)", "connection": "", "addresses": null},
+  "lan": {"name": "br0", "state": "100 (connected)", "connection": "travel-lan", "addresses": ["10.81.0.1/24"]},
+  "saved": null,
+  "setup_connection": "travel-setup",
+  "setup_address": "10.82.0.1",
+  "lan_address": "10.81.0.1",
+  "trusted_uplink": false,
+  "error": "nmcli: exit status 8"
+}

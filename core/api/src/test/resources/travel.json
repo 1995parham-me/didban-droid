@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-02T18:52:07.481203917+01:00",
+  "mode": "uplink",
+  "signal": 72,
+  "weak": false,
+  "clients": [
+    {"network": "lan", "mac": "b6:73:5f:00:00:01", "ip": "10.81.0.12", "name": "laptop", "expires": "2026-12-02T19:52:01+01:00"},
+    {"network": "lan", "mac": "12:3a:3a:00:00:02", "ip": "10.81.0.13", "expires": "2026-12-02T19:40:11+01:00"},
+    {"network": "setup", "mac": "aa:bb:cc:00:00:03", "ip": "10.82.0.10", "name": "tablet", "expires": "2026-12-02T19:10:00+01:00"}
+  ],
+  "uplink": {"name": "wlan0", "state": "100 (connected)", "connection": "Phone", "addresses": ["192.168.43.12/24"], "gateway": "192.168.43.1"},
+  "lan": {"name": "br0", "state": "100 (connected)", "connection": "travel-lan", "addresses": ["10.81.0.1/24"]},
+  "saved": [
+    {"uuid": "6b1c3c4e-2f0a-4c8b-9d2e-1a2b3c4d5e6f", "name": "Phone", "ssid": "Phone", "priority": 100, "active": true, "trusted": true},
+    {"uuid": "0f9e8d7c-6b5a-4f3e-8d2c-1b0a9f8e7d6c", "name": "Hotel Lobby", "ssid": "Hotel Lobby", "priority": 10, "active": false, "trusted": false}
+  ],
+  "setup_connection": "travel-setup",
+  "setup_address": "10.82.0.1",
+  "lan_address": "10.81.0.1",
+  "portal_until": "2026-12-02T18:57:07.481203917+01:00",
+  "trusted_uplink": true
+}

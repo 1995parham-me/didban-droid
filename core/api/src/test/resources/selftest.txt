@@ -1,0 +1,14 @@
+== the node
+INFO  the clock is synced (2026-12-02 17:52:07 UTC)
+INFO  the tunnel uses hy2-home
+INFO    hy2-home       Hysteria2  265 ms
+== services
+PASS  travel-policy is running
+PASS  pasadizo-travel is running
+FAIL  nftables is running
+      -> the firewall is not loaded; run systemctl start nftables
+== the exit
+      tunnel 203.0.113.7, uplink 198.51.100.9, LAN client 203.0.113.7
+PASS  the LAN client leaves by the tunnel's exit
+
+== some checks FAILED

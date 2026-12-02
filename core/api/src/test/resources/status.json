@@ -1,0 +1,23 @@
+{
+  "host": "chopper",
+  "version": "v0.9.0",
+  "started": "2026-12-02T08:00:00.5+01:00",
+  "now": "2026-12-02T18:52:07+01:00",
+  "timezone": "Europe/Madrid",
+  "poll_seconds": 30,
+  "sensors": {"bmp180": true, "ds3231": true, "oled": true, "led": true},
+  "reading": {
+    "at": "2026-12-02T18:52:00+01:00",
+    "temperature_c": 24.5,
+    "pressure_pa": 101325,
+    "rtc_temperature_c": 26.25,
+    "rtc_time": "2026-12-02T18:52:00+01:00",
+    "adc": [{"index": 0, "raw": 128, "volts": 1.65}],
+    "probes": [{"id": "28-0316a2794bff", "celsius": 21.5}]
+  },
+  "rtc_drift_seconds": 0.4,
+  "tunnel": true,
+  "travel": true,
+  "led": "up",
+  "led2": "joined"
+}
