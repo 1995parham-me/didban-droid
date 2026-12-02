@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  didban speaks plain HTTP, and the node sits at a private address:
+  10.81.0.1 on its LAN, 10.82.0.1 on its setup Wi-Fi, and an address on the
+  phone's hotspot. Android picks the hotspot's subnet at random from the
+  private ranges, and this file can name single hosts but not a range, so the
+  hotspot cannot be listed here.
+
+  Cleartext is therefore allowed in the base config and limited in code:
+  DidbanClient, the app's only network client, refuses any host that is not an
+  IPv4 literal in 10/8, 172.16/12, 192.168/16 or 127/8 (Ipv4.isPrivate in
+  core/api, with tests) before it opens a socket. The app resolves no names
+  and talks to no public address.
+-->
+<network-security-config xmlns:tools="http://schemas.android.com/tools">
+    <base-config
+        cleartextTrafficPermitted="true"
+        tools:ignore="InsecureBaseConfiguration">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
