@@ -1,7 +1,7 @@
 [versions]
 agp = "9.5.3"
 kotlin = "2.4.21"
-ktlint = "14.2.0"
+ktlint = "15.0.1"
 
 composeBom = "2026.11.01"
 activity = "1.13.0"
